@@ -1,0 +1,80 @@
+[
+  {
+    "case_id": "CASE-01",
+    "po_number": "PO-1001",
+    "invoice_number": "INV-5001",
+    "po_tax_id": "12345678000190",
+    "invoice_tax_id": "12345678000190",
+    "po_unit_price": 1000.00,
+    "invoice_unit_price": 1005.00,
+    "po_tax_rate": 0.05,
+    "invoice_tax_rate": 0.05,
+    "po_description": "Electric forklift rental 2.5t - monthly contract",
+    "invoice_description": "Electric forklift rental 2.5t - nov/26 period"
+  },
+  {
+    "case_id": "CASE-02",
+    "po_number": "PO-1002",
+    "invoice_number": "INV-5002",
+    "po_tax_id": "12345678000190",
+    "invoice_tax_id": "12345678000190",
+    "po_unit_price": 1000.00,
+    "invoice_unit_price": 1080.00,
+    "po_tax_rate": 0.05,
+    "invoice_tax_rate": 0.05,
+    "po_description": "SAP Ariba technical support - monthly bundle",
+    "invoice_description": "SAP Ariba technical support - monthly bundle"
+  },
+  {
+    "case_id": "CASE-03",
+    "po_number": "PO-1003",
+    "invoice_number": "INV-5003",
+    "po_tax_id": "12345678000190",
+    "invoice_tax_id": "12345678000190",
+    "po_unit_price": 2500.00,
+    "invoice_unit_price": 2500.00,
+    "po_tax_rate": 0.05,
+    "invoice_tax_rate": 0.05,
+    "po_description": "Network monitoring software license",
+    "invoice_description": "Cloud migration and implementation advisory"
+  },
+  {
+    "case_id": "CASE-04",
+    "po_number": "PO-1004",
+    "invoice_number": "INV-5004",
+    "po_tax_id": "12345678000190",
+    "invoice_tax_id": "99887766000155",
+    "po_unit_price": 800.00,
+    "invoice_unit_price": 800.00,
+    "po_tax_rate": 0.02,
+    "invoice_tax_rate": 0.02,
+    "po_description": "HVAC preventive maintenance",
+    "invoice_description": "HVAC preventive maintenance"
+  },
+  {
+    "case_id": "CASE-05",
+    "po_number": "PO-1005",
+    "invoice_number": "INV-5002",
+    "po_tax_id": "12345678000190",
+    "invoice_tax_id": "12345678000190",
+    "po_unit_price": 1000.00,
+    "invoice_unit_price": 1000.00,
+    "po_tax_rate": 0.05,
+    "invoice_tax_rate": 0.05,
+    "po_description": "SAP Ariba technical support - monthly bundle",
+    "invoice_description": "SAP Ariba technical support - monthly bundle"
+  },
+  {
+    "case_id": "CASE-06",
+    "po_number": "PO-1006",
+    "invoice_number": "INV-5006",
+    "po_tax_id": "12345678000190",
+    "invoice_tax_id": "12345678000190",
+    "po_unit_price": 1500.00,
+    "invoice_unit_price": 1500.00,
+    "po_tax_rate": 0.02,
+    "invoice_tax_rate": 0.09,
+    "po_description": "Facility janitorial services",
+    "invoice_description": "Facility janitorial services"
+  }
+]
