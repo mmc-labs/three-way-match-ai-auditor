@@ -1,4 +1,6 @@
 # three-way-match-ai-auditor
+![CI](https://github.com/mmc-labs/three-way-match-ai-auditor/actions/workflows/ci.yml/badge.svg)
+
 
 Hybrid **Purchase Order (PO) × Invoice (3-Way Match)** audit pipeline combining **deterministic business rules in Python**, **strict Pydantic schemas**, **offline mock execution (`--mock-llm`)**, and **automated quality evaluation (`evals`)**.
 
