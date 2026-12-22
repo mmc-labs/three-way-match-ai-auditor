@@ -24,3 +24,12 @@ three-way-match-ai-auditor/
 ├── eval_quality.py          # Automated quality & zero-false-positive evaluation suite
 ├── schemas.py               # Pydantic data contracts and decision enums
 └── requirements.txt         # Python dependencies
+```
+## Sample Output
+
+### 1. Approved Case Within Tolerance (`CASE-01`)
+![Approved Audit Output](docs/screenshots/print1.jpg)
+
+### 2. Blocked Anomaly via Deterministic Guardrails (`CASE-02`)
+![Rejected Audit Output](docs/screenshots/print2.jpg)
+
